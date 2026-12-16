@@ -6,7 +6,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict qobCZ0wmyI2vdU5lO2KrPjGhYZqIrDskKdhFK392Pr4Gbj8y7QjUhB96XIAXsHy
+\restrict HiPYZU3tUI9FajAInajIELtlhFXGMxiwW5Sy9nndQa6AVtISFxMFObaiYun94wk
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 18.7 (Ubuntu 18.7-1.pgdg26.04+5)
@@ -7368,5 +7368,5 @@ CREATE POLICY votos_select ON public.painel_votes FOR SELECT USING ((auth.role()
 -- PostgreSQL database dump complete
 --
 
-\unrestrict qobCZ0wmyI2vdU5lO2KrPjGhYZqIrDskKdhFK392Pr4Gbj8y7QjUhB96XIAXsHy
+\unrestrict HiPYZU3tUI9FajAInajIELtlhFXGMxiwW5Sy9nndQa6AVtISFxMFObaiYun94wk
 
